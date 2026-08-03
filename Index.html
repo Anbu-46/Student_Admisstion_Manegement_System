@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <link rel="stylesheet" href="Style.css" />
+  </head>
+  <body>
+    <div class="container">
+
+      <h1>College Admission Form</h1>
+      
+      <form>
+
+        <label for="studentName">Student Name</label>
+        <input type="text" placeholder="Enter Student Name" id="studentName" />
+
+        <label for="email">Email</label>
+        <input type="email" placeholder="Enter Email" id="email" />
+
+        <label for="DateofBirth">Date of Birth</label>
+        <input type="date" id="DateofBirth" />
+
+        <label for="gender">Gender</label>
+        <input type="text" placeholder="Enter your Gender" id="gender"/>
+
+        <label for="PhoneNumber">Phone Number</label>
+        <input type="tel" placeholder="Enter Phone Number" id="PhoneNumber" maxlength="10" />
+
+        <label for="guardianName">Guardian Name</label>
+        <input type="text" placeholder="Enter Guardian Name" id="guardianName" />
+
+        <label for="parentPhoneNumber">Parent's Phone Number</label>
+        <input type="tel" placeholder="Enter Parent's Phone Number" id="parentPhoneNumber" maxlength="10" />
+
+        <label for="age">Age</label>
+        <input type="number" placeholder="Enter Age" id="age" />
+
+        <label for="Department">Department</label>
+        <select id="Department">
+          <option value="">Select Department</option>
+          <option value="B.TECH CSBS">B.TECH CSBS</option>
+          <option value="B.TECH CSE">B.TECH CSE</option>
+          <option value="B.TECH ECE">B.TECH ECE</option>
+          <option value="B.TECH MECH">B.TECH MECH</option>
+          <option value="B.TECH CIVIL">B.TECH CIVIL</option> 
+          <option value="B.TECH AIDS">B.TECH AIDS</option>
+          <option value="B.TECH FT">B.TECH FT</option>
+          <option value="B.TECH EEE">B.TECH EEE</option>
+          <option value="B.TECH PCE">B.TECH PCE</option>
+          <option value="B.TECH PE">B.TECH PE</option>
+        </select>
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
