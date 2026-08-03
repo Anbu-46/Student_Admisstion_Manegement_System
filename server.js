@@ -47,7 +47,8 @@ app.post('/students',function(req, res) {
     res.json({
         message: 'Student data received!'
     });
-});
-});app.listen(port,function(){ 
+  });
+}); 
+app.listen(port,function(){ 
     console.log('Server is running on port ' + port);
 });
