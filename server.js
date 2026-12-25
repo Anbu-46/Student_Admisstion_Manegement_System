@@ -10,7 +10,7 @@ app.use(express.json());
 const db = new Pool({
     host: 'localhost',
     user: 'postgres',
-    password: 'Chelloanbu',
+    password: '*******',
     database: 'college_admission',
     port: 5432
 });
